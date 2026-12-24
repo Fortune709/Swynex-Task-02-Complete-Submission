@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Normalize all supplied rows and produce finite CPM values.,160 rows normalized; CPM column produced.,PASS,normalized_counts.csv; normal input execution
+T02,Missing or empty input,Reject empty input.,ValueError: Input data is empty; at least one record is required.,PASS,Empty DataFrame execution; captured validation message
+T03,Constraint violation,Reject library_size equal to zero.,ValueError: library_size must be greater than zero.,PASS,Synthetic test row with library_size=0; captured validation message

@@ -1,0 +1,7 @@
+metric,value,interpretation
+total_records,160,Number of input rows processed.
+zero_raw_count_records,0,Rows where raw_count equals zero.
+nonzero_raw_count_records,160,Rows where raw_count is greater than zero.
+zero_library_size_records,0,Rows with library_size equal to zero; these cannot be normalized.
+minimum_library_size,101710,Smallest library_size in the supplied input.
+maximum_library_size,496988,Largest library_size in the supplied input.

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"160 records normalized; normalized_count_cpm calculated as raw_count / library_size * 1,000,000.",160 records returned; all normalized_count_cpm values finite; first-row CPM=9359.551186.,PASS,Evidence: normalized_counts.csv; zero_count_inspection.csv; execution of normalize_counts(source).
+T02,Missing or empty input,Reject empty input with a clear validation error.,ValueError raised: Input data is empty; at least one record is required.,PASS,Evidence: empty DataFrame test; validation message captured.
+T03,Constraint violation,Reject library_size equal to zero.,ValueError raised: library_size must be greater than zero.,PASS,Evidence: synthetic invalid row with library_size=0; validation message captured.
